@@ -18,4 +18,15 @@ This project demonstrates testing REST APIs using Postman.
 - Detected and handled invalid inputs  
 
 ## 📸 Screenshots
-(Add screenshots here)# API-Testing-Postman-
+
+### GET Request
+![Request](request.png)
+
+### API Response (JSON)
+![Response](response.png)
+
+### Status Code 200 OK
+![200](status-200.png)
+
+### Error Handling (404 Not Found)
+![404](error-404.png)
